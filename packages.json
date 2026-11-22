@@ -1,0 +1,12 @@
+{
+    "minimumVersion": 1,
+    "packages": [
+        {
+            "name": "delta",
+            "title": "Delta",
+            "version": "202611221737",
+            "location": "delta.json",
+            "priority": 1
+        }
+    ]
+}
